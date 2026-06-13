@@ -2,7 +2,7 @@
 
 A machine learning web app that segments customers into value-based groups (Low, Medium, High Value) using **K-Means clustering**, built with **Streamlit**, **scikit-learn**, and **Plotly**.
 
-🔗 **Live Demo:** _add your Streamlit Cloud link here after deployment_
+🔗 **Live Demo:** https://customer-segmentation-app-kc4punyxkcbpbnksnwcylv.streamlit.app
 
 ---
 
